@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "nlp-rule-based-chatbot",
+  "private_key_id": "6ee0e61ba7dcc24001cd42325e52ac662a2ff107",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCl0ILDgzCAeujT\nc0e1/VlKGjvyqYv4dK6I3rf+MAUnA7667x0/l9j8Uren10hUvL5lfOjbDUGj6QsZ\nbn7IkddSZx/4NtiVJeVi1dvct2En94Y1+x9S9+WjxhTFzqzzjI3lz3u8/CDiQI7T\nEmpxylEJGwU8Kf9ETQe0kvZDj5ugCc2h8BHMMeUSootnuk566K5HsoW99fW4j8bK\n04gUtmcyM+A6E+ICCU7IcrScSH0Po7ZTCewx6lwhfMDIXI6cX2nfCgf+f4cYilp9\nFwmojvZHBEHcW9uX5NQlj46PaLPpPsfh6/daodaGDSB4BcCs+BET+FsBy01JuxXw\n5eLzNXCvAgMBAAECggEAOSVX877SZ+00Ma/AzrFeZQIOmA6jzUCVaFltyv5MwEnz\noWRITcLtBuURI5i39nBIJBz8+YWjkjR+XUjuC/zrWxxscbShRyHU4Q+4YuSWaNpP\nWGpQPN1vuNZLEXMtuxA9VS8BQ7wXLzK1pnvp0Ia8D+nOj5Ifxi/QEIU3t0gWh/xa\n69Tb/1ITHQgQLym6x+AEPG8vMp04nVQGkfHDX33A62b4z+9S40E18GdMWGuuyVSp\n9qiZaDg87en6YoAZaAWAGg3SVYR+HjgmTNMHt3XKy8DGfAkweu3+reTv/uoeGvAV\nv48L2XX7rkmvpN40D91gvCIuFqKU6koX3aYIgJTeHQKBgQDP4yOw+RtnutzZmRTe\nSCh9gSldDBfWtu6/5fDKGvqEmuJxSC+DcFNz/FwKBy2l/M5MRXtt+GkW3nKfU/t6\n7bBKf417PqDpspgNOuj0m+6mlFaMzyrAGV3lKmdruapboNAY6fiQ5/dJeg0Y2F7r\nO1sacZni94nMXp4GGDyR+EXTOwKBgQDMMKcltX/Eo7QoeUieEQuM5ocIRRmSdLzT\nQXt9U/hB/UPLwBrjkctUrxfMBA+LEmi/+sT7Q/+wyamiMFFHLwFctRmtWTZFpAhA\nENgZuYvg5mJmbDFyfocBhmyraez2U5JchxB/AlFcSitzru6TDBlZeVtvOtUUfEyF\nqaMNbsdZHQKBgBjONZgMYWTDO08LoR3U5l/zZYggxUdtlJd5TH4RMgtYn+R8hI7e\nfFa+qgzYRm4j+EnJkKzSk1eTO4Ifd0Z3zi1VgwBNvM2l7dbGTL3DTXq7AIjUv3kk\njbumj6ifAuDkE3Clmm9P/oXZ9m4cg1b2QiypmX8nol2sfJallbSlN0+5AoGAUlvl\nb15P1L668gBJfAggAosROBK3B82yQ/uLlbeC0QsYh1xK/DNYMiYVkSKqKkwYmCbL\nwRViUqpkk5itj+qzv/MEElmDfH93HHAu2eFvPB1w3yMQpr/GMKVJu7IT9B8tT8ji\nrHgA3RrFf/m1HPaqWt6KNMkkHQktzFPqAocGPTkCgYEAyASh6h4n3ovXJY3tXcZi\nufYMFsXEEBEZNwVvWTMoSWTZBVS89qs2D+8wGr3lIG0+acjWWRkNPfnhmpYKrI8g\nWg140QTI641OcGEcschOO58PRIL2t3DznD5NMAb0ZwulESvPgCwiSw1Ft6taBZP8\n1z+wTrOBFTWVLwrSLkMzJPA=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@nlp-rule-based-chatbot.iam.gserviceaccount.com",
+  "client_id": "102118911662272432290",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40nlp-rule-based-chatbot.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

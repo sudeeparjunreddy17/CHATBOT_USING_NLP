@@ -1,0 +1,687 @@
+[
+  {
+    "chat_id": "chat_2",
+    "title": "hi",
+    "messages": [
+      {
+        "role": "user",
+        "text": "hi"
+      },
+      {
+        "role": "bot",
+        "text": "HII THIS IS OFFICIAL CHATBOT OF SR UNIVERSITY"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_2",
+    "title": "New Chat",
+    "messages": [],
+    "pinned": false
+  },
+  {
+    "chat_id": "chat_3",
+    "title": "New Chat",
+    "messages": [],
+    "pinned": false
+  },
+  {
+    "chat_id": "chat_4",
+    "title": "New Chat",
+    "messages": [],
+    "pinned": false
+  },
+  {
+    "chat_id": "chat_5",
+    "title": "hello",
+    "messages": [
+      {
+        "role": "user",
+        "text": "hello"
+      },
+      {
+        "role": "bot",
+        "text": "Connecting you to support..."
+      },
+      {
+        "role": "bot",
+        "text": "hey there ! How can I help you?"
+      },
+      {
+        "role": "user",
+        "text": "what is  cutoff for ece"
+      },
+      {
+        "role": "bot",
+        "text": "450000"
+      }
+    ],
+    "pinned": false
+  },
+  {
+    "chat_id": "chat_6",
+    "title": "New Chat",
+    "messages": [],
+    "pinned": false
+  },
+  {
+    "chat_id": "chat_7",
+    "title": "hi",
+    "messages": [
+      {
+        "role": "user",
+        "text": "hi"
+      },
+      {
+        "role": "bot",
+        "text": "HII THIS IS OFFICIAL CHATBOT OF SR UNIVERSITY"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_8",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "50 Years of Academic Excellence\n5 Lakhs+ Alumni Across the Globe\n450+ Ph.D Faculty Members\n\n1200+ Placements in 2025\nHighest Package: 51 LPA (Microsoft)\nHighest Internship: 1.25 LPM (Microsoft)\n\nRanked #7 Private University in India\nGlobal Rank Band: 801-1000"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "CSE (AI & ML, Cybersecurity, Data Science, AR/VR)\nECE (VLSI, Robotics)\nEEE (Renewable, EV)\nMechanical, Civil\n\nAlso:\nBusiness, Agriculture, B.Sc, B.Com, BCA"
+      },
+      {
+        "role": "user",
+        "text": "Infrastructure"
+      },
+      {
+        "role": "bot",
+        "text": "Library, Sports & Gym, Hostel, Dining Hall,\nGreen Campus, SRiX, Canteen"
+      },
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "50 Years of Academic Excellence\n5 Lakhs+ Alumni Across the Globe\n450+ Ph.D Faculty Members\n\n1200+ Placements in 2025\nHighest Package: 51 LPA (Microsoft)\nHighest Internship: 1.25 LPM (Microsoft)\n\nRanked #7 Private University in India\nGlobal Rank Band: 801-1000"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "CSE (AI & ML, Cybersecurity, Data Science, AR/VR)\nECE (VLSI, Robotics)\nEEE (Renewable, EV)\nMechanical, Civil\n\nAlso:\nBusiness, Agriculture, B.Sc, B.Com, BCA"
+      },
+      {
+        "role": "user",
+        "text": "Infrastructure"
+      },
+      {
+        "role": "bot",
+        "text": "Library, Sports & Gym, Hostel, Dining Hall,\nGreen Campus, SRiX, Canteen"
+      },
+      {
+        "role": "user",
+        "text": "Address"
+      },
+      {
+        "role": "bot",
+        "text": "SR University,\nAnanthasagar, Hasanparthy,\nWarangal - 506371,\nTelangana, India"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "NIRF: 91st Engineering (India)\nTHE Impact: 50th Rank\nNBA Tier 1 Accredited\nGreen Metric: 23rd in India"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_9",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      },
+      {
+        "role": "user",
+        "text": "Infrastructure"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 University Library  \n\u2022 Sports & Gym  \n\u2022 Hostel Facilities  \n\u2022 Dining Hall  \n\u2022 Green Campus  \n\u2022 SRiX Innovation Center  \n\u2022 Canteen"
+      },
+      {
+        "role": "user",
+        "text": "Address"
+      },
+      {
+        "role": "bot",
+        "text": "SR University  \nAnanthasagar, Hasanparthy  \nWarangal - 506371  \nTelangana, India"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_10",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_11",
+    "title": "what is cutoff for cse?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "what is cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      },
+      {
+        "role": "user",
+        "text": "what is cutoff for cee?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      },
+      {
+        "role": "user",
+        "text": "where it is located?"
+      },
+      {
+        "role": "bot",
+        "text": "Connecting to support..."
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_12",
+    "title": "Programs",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_13",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_14",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_15",
+    "title": "why to choose sru?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "why to choose sru?"
+      },
+      {
+        "role": "user",
+        "text": "where is srinadh studying?"
+      },
+      {
+        "role": "user",
+        "text": "why to choose sru?"
+      },
+      {
+        "role": "user",
+        "text": "what us cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_16",
+    "title": "what is cutoff for cse?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "what is cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_17",
+    "title": "who is vc?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "who is vc?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_18",
+    "title": "who is vc?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "who is vc?"
+      },
+      {
+        "role": "user",
+        "text": "who is vc?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_19",
+    "title": "who is vc?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "who is vc?"
+      },
+      {
+        "role": "user",
+        "text": "who is vc"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_20",
+    "title": "who is vc?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "who is vc?"
+      },
+      {
+        "role": "user",
+        "text": "who is vc?"
+      },
+      {
+        "role": "bot",
+        "text": "t"
+      },
+      {
+        "role": "user",
+        "text": "what is cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      },
+      {
+        "role": "user",
+        "text": "why vc?"
+      },
+      {
+        "role": "bot",
+        "text": "t"
+      },
+      {
+        "role": "user",
+        "text": "why sr?"
+      },
+      {
+        "role": "user",
+        "text": "who is hod of cse"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_21",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      },
+      {
+        "role": "user",
+        "text": "Infrastructure"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 University Library  \n\u2022 Sports & Gym  \n\u2022 Hostel Facilities  \n\u2022 Dining Hall  \n\u2022 Green Campus  \n\u2022 SRiX Innovation Center  \n\u2022 Canteen"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_22",
+    "title": "where it is located?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "where it is located?"
+      },
+      {
+        "role": "user",
+        "text": "where it is located?"
+      },
+      {
+        "role": "bot",
+        "text": "because to enjoy"
+      },
+      {
+        "role": "user",
+        "text": "Who is ramakrishna?"
+      },
+      {
+        "role": "user",
+        "text": "who is bokada in sru?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_23",
+    "title": "why better?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "why better?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_24",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      },
+      {
+        "role": "user",
+        "text": "what is cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      },
+      {
+        "role": "user",
+        "text": "Where it is located?"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      },
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      },
+      {
+        "role": "user",
+        "text": "Infrastructure"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 University Library  \n\u2022 Sports & Gym  \n\u2022 Hostel Facilities  \n\u2022 Dining Hall  \n\u2022 Green Campus  \n\u2022 SRiX Innovation Center  \n\u2022 Canteen"
+      },
+      {
+        "role": "user",
+        "text": "Address"
+      },
+      {
+        "role": "bot",
+        "text": "SR University  \nAnanthasagar, Hasanparthy  \nWarangal - 506371  \nTelangana, India"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_25",
+    "title": "University Rankings",
+    "messages": [
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_26",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      },
+      {
+        "role": "user",
+        "text": "University Rankings"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 NIRF Ranking: 91st in Engineering (India)  \n\n\u2022 THE Impact Rankings: 50th Rank (SDGs)  \n\n\u2022 NBA Accreditation: Tier 1  \n  (All B.Tech Programs)  \n\n\u2022 UI Green Metric Ranking: 23rd in India"
+      },
+      {
+        "role": "user",
+        "text": "Whart is cutoff for cse?"
+      },
+      {
+        "role": "bot",
+        "text": "12000"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_27",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      },
+      {
+        "role": "user",
+        "text": "What are the subjects in first year cse?"
+      },
+      {
+        "role": "bot",
+        "text": "The Subjects For 1st Year CSE are: 1. Engineering Mathematics 1, 2. Engineering Physics, 3. Engineering Chemistry, 4. Basic Electrical and Electronics Engineering, 5. Programming for Problem Solving, 6. English for Communication, 7. Environmental Science."
+      },
+      {
+        "role": "user",
+        "text": "What are the specialisations are offered at SRU?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_28",
+    "title": "What is the percentage of facu",
+    "messages": [
+      {
+        "role": "user",
+        "text": "What is the percentage of faculty members holding Ph.D. degrees?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_29",
+    "title": "Why do i need to choose sru?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why do i need to choose sru?"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_30",
+    "title": "My to choose sru?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "My to choose sru?"
+      },
+      {
+        "role": "user",
+        "text": "Thankyou"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_31",
+    "title": "what is the percentage of facu",
+    "messages": [
+      {
+        "role": "user",
+        "text": "what is the percentage of faculty members holding phd degrees"
+      }
+    ]
+  },
+  {
+    "chat_id": "chat_32",
+    "title": "Why Study at SRU ?",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      }
+    ]
+  }
+]
